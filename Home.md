@@ -1,4 +1,4 @@
-## :cherries:Device:cherries:
+## :cherries:Tajo Device:cherries:
 - 함께타조 프로젝트에서 라즈베리파이는 시각장애인이 버스를 편리하게 이용하기 위해 지참하는 디바이스 역할을 제공
 
 - 디바이스의 기능
