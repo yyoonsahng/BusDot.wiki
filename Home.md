@@ -23,7 +23,8 @@
 	```
 	export GOOGLE_APPLICATION_CREDENTIALS="[서비스 계정 키 파일 경로]"
 	```
-        생성되는 Json파일의 내용을 static/tts.json에 입력
+
+  생성되는 Json파일의 내용을 static/tts.json에 입력
 - 네트워크 환경 설정
 
 
